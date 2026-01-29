@@ -1,0 +1,3 @@
+id,sender,subject,status,reason
+1,kargo@bilgi.com,Teslimat Bildirimi,SPAM,"Alıcının genel hitap şekli ('Sayın kullanıcı'), gönderici ve kargo şirketi bilgilerinin eksikliği, takip bağlantısı veya ek detayların olmaması şüphelidir."
+2,kampanya@indirim.com,BÜYÜK FIRSAT! %90 İNDİRİM,SPAM,"Aşırı aciliyet, fırsatı kaçırma korkusu ve sınırlı stok gibi spam taktikleri kullanılıyor."

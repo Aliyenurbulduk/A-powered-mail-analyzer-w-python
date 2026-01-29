@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "sender": "kargo@bilgi.com",
+        "subject": "Teslimat Bildirimi",
+        "body": "Sayın kullanıcı, 4455 nolu kargonuz şubeye ulaşmıştır."
+    },
+    {
+        "id": 2,
+        "sender": "kampanya@indirim.com",
+        "subject": "BÜYÜK FIRSAT! %90 İNDİRİM",
+        "body": "Hemen tıkla, bu fırsatı kaçırma! Sınırlı stok."
+    }
+]
